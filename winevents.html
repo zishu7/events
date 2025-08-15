@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Window Events</title>
+</head>
+<body style="height: 4000px;">
+  <h2>Open your console to see window events</h2>
+
+  <script>
+    window.addEventListener('load', () =>  console.log('Window loaded'))
+
+    window.addEventListener('resize', () =>   console.log("Window resized!"))
+
+    window.addEventListener('scroll', () => console.log("Window scrolled"))
+
+    window.addEventListener('unload', () => console.log('Window unloaded'))
+  </script>
+</body>
+</html>
+

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media events</title>
+</head>
+<body>
+    <h1> Media events </h1>
+
+<video src="valo.mp4" id="video" style="height: 200px;" controls></video>
+</body>
+
+<script>
+let vid=document.getElementById("video")
+
+vid.addEventListener("play",() => console.log("video started playing"))
+vid.addEventListener("pause",() => console.log("video paused"))
+vid.addEventListener("ended",() => alert("trust me i didnt die :)"))
+</script>
+</html>

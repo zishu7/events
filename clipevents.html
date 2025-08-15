@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Clipboard Events Example</title>
+</head>
+<body>
+  <h2>Clipboard Events Demo</h2>
+  <p>Try copying, cutting, and pasting text inside this box:</p>
+  <textarea id="textBox">You can copy, cut, or paste here.</textarea>
+
+  <script>
+    const textBox = document.getElementById('textBox');
+
+    textBox.addEventListener('copy', () => console.log('Copy event triggered'));
+
+    textBox.addEventListener('cut', () => console.log('Cut event triggered'));
+
+    textBox.addEventListener('paste', () => console.log('Paste event triggered'));
+  </script>
+</body>
+</html>

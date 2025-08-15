@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Keyboard Events Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    #log {
+      border: 1px solid #ccc;
+      padding: 10px;
+      height: 200px;
+      overflow-y: auto;
+      background: #f9f9f9;
+    }
+    input {
+      padding: 5px;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+
+<h2 id="h">Keyboard Events: keydown, keyup, keypress</h2>
+<input type="text" id="inputBox" placeholder="Type something">
+
+<script>
+
+    let sushant = document.getElementById("inputBox")
+
+sushant.addEventListener("keydown", () => console.log("Key down:"))
+sushant.addEventListener("keyup", () => console.log("key up :"))
+sushant.addEventListener("keypress",() => console.log("key press:"))
+</script>
+</body>
+</html>
