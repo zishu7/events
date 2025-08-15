@@ -6,7 +6,7 @@
     <title>Document</title>
 </head>
 <body>
-    <h1 id="h"> FORM EVENTS: submit, input, change, focus, blur </h1>
+    <h1> FORM EVENTS: submit, input, change, focus, blur </h1>
 
 <form id="myForm"> 
 <input type="text" id="name" placeholder="Enter name"> 
@@ -16,12 +16,12 @@
 </body>
 <script> 
 let form = document.getElementById("myForm"); 
-let nameInput = document.getElementById("h");
 
 form.addEventListener("input",() => console.log("got input"))
 form.addEventListener("submit",() =>alert("form is submitted"))
 form.addEventListener("change", () => console.log("input changed"))
 
 </script>
+
 
 </html>
